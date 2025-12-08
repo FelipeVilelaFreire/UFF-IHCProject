@@ -21,7 +21,8 @@ const Navbar = () => {
     { path: '/imersao', label: 'Imersão' },
     { path: '/solucao', label: 'Solução' },
     { path: '/prototipo', label: 'Protótipo' },
-    { path: '/pesquisa', label: 'Pesquisa' },
+    { path: '/avaliacao', label: 'Avaliação' },
+    { path: '/pesquisa', label: 'Roadmap' },
     { path: '/equipe', label: 'Equipe' }
   ];
 

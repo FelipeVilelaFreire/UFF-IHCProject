@@ -8,6 +8,7 @@ import Solution from './pages/Solution';
 import Prototype from './pages/Prototype';
 import Research from './pages/Research';
 import Team from './pages/Team';
+import Evaluation from './pages/Evaluation';
 import './App.css';
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
           <Route path="/solucao" element={<Solution />} />
           <Route path="/prototipo" element={<Prototype />} />
           <Route path="/pesquisa" element={<Research />} />
+          <Route path="/avaliacao" element={<Evaluation />} />
           <Route path="/equipe" element={<Team />} />
         </Routes>
       </main>

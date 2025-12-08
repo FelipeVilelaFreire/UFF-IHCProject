@@ -16,6 +16,16 @@ const TimelineResearch = ({ items }) => {
                 <span className="research-timeline-date">{item.date}</span>
               </div>
               <p className="research-timeline-description">{item.description}</p>
+              {item.deliverables && item.deliverables.length > 0 && (
+                <div className="research-timeline-deliverables">
+                  <h4 className="deliverables-title">Entregas:</h4>
+                  <ul className="deliverables-list">
+                    {item.deliverables.map((deliverable, idx) => (
+                      <li key={idx} className="deliverable-item">{deliverable}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
           </div>
         </div>

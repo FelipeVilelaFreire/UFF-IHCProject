@@ -1,47 +1,30 @@
 import Hero from '../components/sections/Hero';
 import TimelineResearch from '../components/ui/research/TimelineResearch';
-import Card from '../components/ui/Card';
 import Button from '../components/ui/Button';
-import { RESEARCH_METHODS } from '../utils/constants';
 import './Research.css';
 
 const Research = () => {
   const timelineItems = [
     {
-      title: 'Definição do Problema',
-      description: 'Identificação e delimitação do escopo do projeto',
-      date: 'Semana 1-2',
-      icon: '📋'
+      title: 'Imersão',
+      description: 'Compreensão profunda do problema através de pesquisas exploratórias e análise do contexto',
+      date: 'Agosto/Setembro - Semana 1-5',
+      icon: '🔍',
+      deliverables: ['Desk Research', 'CSD Matrix', 'Análise Competitiva', 'Entrevistas Qualitativas', 'Questionário Quantitativo']
     },
     {
-      title: 'Revisão Bibliográfica',
-      description: 'Estudo de teorias e trabalhos relacionados',
-      date: 'Semana 3-4',
-      icon: '📚'
+      title: 'Ideação',
+      description: 'Síntese dos dados coletados e geração de soluções criativas para os problemas identificados',
+      date: 'Setembro/Outubro - Semana 6-10',
+      icon: '💡',
+      deliverables: ['Personas', 'Cenários', 'Crazy 4', 'Modelo de Tarefas', 'Protótipo Alta Fidelidade']
     },
     {
-      title: 'Planejamento da Pesquisa',
-      description: 'Definição de métodos e ferramentas',
-      date: 'Semana 5',
-      icon: '🎯'
-    },
-    {
-      title: 'Coleta de Dados',
-      description: 'Entrevistas e questionários com usuários',
-      date: 'Semana 6-8',
-      icon: '📊'
-    },
-    {
-      title: 'Análise e Síntese',
-      description: 'Processamento e interpretação dos dados',
-      date: 'Semana 9-10',
-      icon: '🔍'
-    },
-    {
-      title: 'Prototipagem',
-      description: 'Desenvolvimento da solução proposta',
-      date: 'Semana 11-12',
-      icon: '🎨'
+      title: 'Avaliação',
+      description: 'Validação da solução através de métodos de avaliação de usabilidade com usuários reais',
+      date: 'Novembro/Dezembro - Semana 11-14',
+      icon: '✅',
+      deliverables: ['Avaliação Heurística', 'First Click Test', 'Percurso Cognitivo', 'Entrega final do site']
     }
   ];
 
@@ -53,84 +36,29 @@ const Research = () => {
         showScrollIndicator={true}
       />
 
-      <section className="section methods-section">
-        <div className="container">
-          <h2 className="section-title">Métodos Utilizados</h2>
-          <p className="section-subtitle">
-            Combinamos diferentes abordagens para obter uma visão completa do problema
-          </p>
-          
-          <div className="methods-grid">
-            {RESEARCH_METHODS.map((method, index) => (
-              <div key={index} className="method-card">
-                <div className="method-header">
-                  <h3 className="method-title">{method.title}</h3>
-                  <div className="method-stats">
-                    <span className="method-stat">
-                      <strong>{method.participants}</strong> {method.duration === 'Online' ? 'respostas' : method.duration === 'Plataformas' ? 'analisadas' : 'participantes'}
-                    </span>
-                    {method.duration !== 'Online' && method.duration !== 'Plataformas' && (
-                      <span className="method-stat">
-                        <strong>{method.duration}</strong> cada
-                      </span>
-                    )}
-                  </div>
-                </div>
-                <p className="method-description">{method.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="section timeline-section">
         <div className="container">
-          <h2 className="section-title">Cronograma do Projeto</h2>
-          <TimelineResearch items={timelineItems} />
-        </div>
-      </section>
+          <h2 className="section-title">Roadmap do Projeto</h2>
 
-      <section className="section findings-section">
-        <div className="container">
-          <h2 className="section-title">Principais Descobertas</h2>
-          
-          <div className="findings-grid">
-            <div className="finding-card">
-              <div className="finding-icon">🎯</div>
-              <h3 className="finding-title">Necessidade de Centralização</h3>
-              <p className="finding-text">
-                Participantes relataram frustração com a dispersão de informações 
-                em múltiplas plataformas.
-              </p>
-            </div>
-            
-            <div className="finding-card">
-              <div className="finding-icon">🚧</div>
-              <h3 className="finding-title">Barreiras para Iniciantes</h3>
-              <p className="finding-text">
-                Muitos sentem-se intimidados ao tentar participar de atividades novas 
-                sem conhecer ninguém.
-              </p>
-            </div>
-            
-            <div className="finding-card">
-              <div className="finding-icon">⏰</div>
-              <h3 className="finding-title">Tempo Desperdiçado</h3>
-              <p className="finding-text">
-                Horas gastas procurando informações sobre atividades 
-                de interesse sem sucesso.
-              </p>
-            </div>
-            
-            <div className="finding-card">
-              <div className="finding-icon">💰</div>
-              <h3 className="finding-title">Transparência de Custos</h3>
-              <p className="finding-text">
-                Falta de informações claras sobre preços e requisitos 
-                é uma barreira significativa.
-              </p>
-            </div>
+          <div className="roadmap-intro">
+            <p className="roadmap-intro-text">
+              O desenvolvimento do HobbyLocal seguiu uma metodologia organizada em três grandes momentos: Imersão, Ideação e Avaliação. Essa divisão nos permitiu trabalhar de forma estruturada, sempre colocando as necessidades dos usuários no centro de cada decisão tomada ao longo da disciplina de IHC.
+            </p>
+
+            <p className="roadmap-intro-text">
+              No primeiro momento, dedicamos nossos esforços a entender a fundo o contexto e os desafios enfrentados pelos potenciários usuários da plataforma. Estruturamos nosso How Might We como ponto de partida para delimitar o escopo do problema. Conduzimos pesquisas exploratórias envolvendo entrevistas qualitativas e questionários quantitativos, além de realizar uma análise competitiva detalhada para mapear o que já existe no mercado. Esse trabalho investigativo foi fundamental para que pudéssemos embasar nossas decisões futuras em evidências concretas e não apenas em suposições.
+            </p>
+
+            <p className="roadmap-intro-text">
+              A partir dos aprendizados da fase anterior, partimos para a concepção de soluções concretas. Desenvolvemos Personas que representam os diferentes tipos de usuários que nossa plataforma atende, acompanhadas de Cenários-Problema que ilustram situações reais de uso. Exploramos alternativas criativas por meio da técnica Crazy 4 e organizamos as interações através de um Modelo de Tarefas bem definido. Todo esse trabalho culminou na criação do protótipo de alta fidelidade da solução proposta.
+            </p>
+
+            <p className="roadmap-intro-text">
+              Na fase final, concentramos nossos esforços em validar e refinar o que foi construído. Realizamos uma Avaliação Heurística minuciosa para verificar se a interface segue boas práticas de usabilidade. Aplicamos o teste First Click para confirmar se os elementos da interface são facilmente localizáveis pelos usuários quando precisam realizar tarefas específicas. Completamos essa análise com o Percurso Cognitivo, que nos permitiu entender o raciocínio dos usuários durante a navegação. Esses métodos revelaram oportunidades de melhoria importantes para tornar a experiência mais fluida e satisfatória.
+            </p>
           </div>
+
+          <TimelineResearch items={timelineItems} />
         </div>
       </section>
 

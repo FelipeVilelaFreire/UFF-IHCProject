@@ -1,0 +1,1021 @@
+.evaluation-page {
+  padding-top: 70px;
+}
+
+.evaluation-page .section-title {
+  margin-bottom: 2rem;
+}
+
+.evaluation-page .method-explanation p {
+  font-size: var(--text-lg);
+}
+
+.cognitive-section .method-explanation {
+  max-width: 1200px;
+  line-height: 1.8;
+}
+
+.cognitive-section .method-explanation p {
+  margin-bottom: 2rem;
+  font-size: var(--text-lg);
+  line-height: 1.8;
+}
+
+/* Intro Section */
+.intro-section {
+  background-color: var(--bg-secondary);
+}
+
+.methods-overview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.method-overview-card {
+  background: var(--white);
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  transition: all 0.3s ease;
+  border-bottom: 4px solid var(--primary);
+}
+
+.method-overview-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-xl);
+}
+
+.method-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.method-overview-card h3 {
+  font-size: var(--text-xl);
+  font-weight: var(--font-semibold);
+  color: var(--gray-900);
+  margin-bottom: 0.5rem;
+}
+
+.method-overview-card p {
+  color: var(--gray-600);
+  font-size: var(--text-sm);
+}
+
+/* First Click Section */
+.firstclick-section {
+  background-color: var(--bg-primary);
+}
+
+.firstclick-section .method-explanation {
+  margin-bottom: 5rem;
+}
+
+/* First Click Task Items */
+.firstclick-task-item {
+  display: grid;
+  grid-template-columns: 350px 300px 1fr;
+  gap: 2rem;
+  align-items: start;
+  margin-bottom: 5rem;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.firstclick-task-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: left;
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  align-self: start;
+}
+
+.firstclick-task-info h3 {
+  font-size: var(--text-xl);
+  font-weight: var(--font-semibold);
+  color: var(--gray-900);
+  margin-bottom: 0.5rem;
+}
+
+.firstclick-task-info p {
+  color: var(--gray-700);
+  line-height: var(--leading-relaxed);
+  font-size: var(--text-base);
+  flex-grow: 1;
+}
+
+.firstclick-success-rate {
+  font-weight: var(--font-bold);
+  color: var(--primary);
+  font-size: var(--text-lg);
+  padding: 0.75rem 1.25rem;
+  background: var(--primary-50);
+  border-radius: 8px;
+  text-align: center;
+  border-left: 4px solid var(--primary);
+  margin-top: auto;
+}
+
+.firstclick-screen {
+  background: var(--white);
+  padding: 1rem;
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.firstclick-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.firstclick-heatmaps {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.firstclick-heatmaps img {
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  background: var(--white);
+  padding: 1rem;
+  box-shadow: var(--shadow-md);
+}
+
+.heatmap-label {
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  color: var(--gray-800);
+  margin-bottom: 1rem;
+  margin-top: 0;
+}
+
+.firstclick-conclusion {
+  max-width: 1200px;
+  margin: 5rem auto 3rem;
+  padding: 2.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+}
+
+.conclusion-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.conclusion-text p {
+  color: var(--gray-700);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+
+.conclusion-text p:last-child {
+  margin-bottom: 0;
+}
+
+.conclusion-text ul {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+}
+
+.conclusion-text ul li {
+  color: var(--gray-700);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  padding-left: 2rem;
+  position: relative;
+}
+
+.conclusion-text ul li::before {
+  content: '•';
+  position: absolute;
+  left: 0.5rem;
+  color: var(--primary);
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.conclusion-text strong {
+  color: var(--gray-900);
+  font-weight: 700;
+}
+
+.evaluation-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 3rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.evaluation-description h3,
+.evaluation-results h3 {
+  font-size: var(--text-xl);
+  font-weight: var(--font-semibold);
+  color: var(--gray-900);
+  margin-bottom: 1rem;
+}
+
+.evaluation-description p {
+  color: var(--gray-700);
+  line-height: var(--leading-relaxed);
+  margin-bottom: 1.5rem;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-list li {
+  padding: 0.75rem 1rem;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+  color: var(--gray-700);
+  position: relative;
+  padding-left: 2.5rem;
+}
+
+.task-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 1rem;
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.results-placeholder,
+.findings-placeholder,
+.improvements-placeholder {
+  background: var(--bg-tertiary);
+  border: 2px dashed var(--gray-300);
+  border-radius: 12px;
+  padding: 3rem 2rem;
+  text-align: center;
+  color: var(--gray-500);
+}
+
+.placeholder-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+  opacity: 0.6;
+}
+
+/* Method Explanation */
+.method-explanation {
+  max-width: 1200px;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+
+.method-explanation p {
+  color: var(--gray-700);
+  line-height: var(--leading-relaxed);
+  font-size: var(--text-base);
+  margin-bottom: 1rem;
+}
+
+.method-explanation p:last-child {
+  margin-bottom: 0;
+}
+
+/* Heuristic Section */
+.heuristic-section {
+  background-color: var(--bg-tertiary);
+}
+
+.heuristic-images-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  margin-top: 3rem;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  align-items: center;
+}
+
+.heuristic-images-grid img {
+  width: 90%;
+  max-width: 1200px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.heuristic-images-grid img:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.heuristic-analysis {
+  max-width: 1200px;
+  margin: 4rem auto 3rem;
+  padding: 0 2rem;
+}
+
+.analysis-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.analysis-text {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 3rem;
+}
+
+.analysis-text p {
+  color: var(--gray-700);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+
+.analysis-text p:last-child {
+  margin-bottom: 0;
+}
+
+.analysis-text strong {
+  color: var(--gray-900);
+  font-weight: 700;
+}
+
+.heuristic-charts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.heuristic-charts img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background: white;
+  padding: 1rem;
+  transition: all 0.3s ease;
+}
+
+.heuristic-charts img:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.report-section {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.report-intro-text {
+  color: var(--gray-700);
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.report-button-container {
+  display: flex;
+  justify-content: center;
+}
+
+/* Heuristic Evaluation Items */
+.heuristic-evaluation-item {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 3rem;
+  align-items: start;
+  margin-bottom: 6rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.heuristic-evaluation-item.reverse {
+  grid-template-columns: 1fr 300px;
+}
+
+.heuristic-evaluation-item.reverse .heuristic-screen {
+  order: 2;
+}
+
+.heuristic-evaluation-item.reverse .heuristic-violations {
+  order: 1;
+}
+
+.heuristic-screen {
+  background: var(--white);
+  padding: 1rem;
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+}
+
+.heuristic-screen img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.heuristic-violations {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.violation-card {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  border-top: 3px solid var(--primary);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.violation-card h4 {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--gray-900);
+  margin-bottom: 1rem;
+}
+
+.violation-card p {
+  color: var(--gray-700);
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  font-weight: var(--font-medium);
+}
+
+.violation-card:last-child p {
+  text-align: left;
+  font-weight: normal;
+}
+
+.violation-severity {
+  font-size: var(--text-lg);
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  font-weight: var(--font-bold);
+  display: inline-block;
+}
+
+.violation-severity.high {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--error);
+}
+
+.violation-severity.medium {
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--accent);
+}
+
+.violation-severity.low {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--success);
+}
+
+/* Cognitive Walkthrough Section */
+.cognitive-section {
+  background-color: var(--bg-tertiary);
+}
+
+.cognitive-questions-section {
+  max-width: 900px;
+  margin: 3rem auto;
+}
+
+.cognitive-questions-section h3 {
+  font-size: var(--text-xl);
+  font-weight: var(--font-semibold);
+  color: var(--gray-900);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.cognitive-questions {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.cognitive-questions li {
+  padding: 1rem 1.25rem;
+  background: var(--white);
+  border-radius: 8px;
+  color: var(--gray-700);
+  position: relative;
+  padding-left: 3rem;
+  border-left: 4px solid var(--secondary);
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+}
+
+.cognitive-questions li::before {
+  content: '?';
+  position: absolute;
+  left: 1.25rem;
+  color: var(--secondary);
+  font-weight: bold;
+  font-size: var(--text-lg);
+}
+
+.cognitive-insights-section {
+  max-width: 1200px;
+  margin: 3rem auto 0;
+  padding: 2.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+}
+
+.insights-subtitle {
+  font-size: 1.5rem;
+  font-weight: var(--font-semibold);
+  color: var(--gray-900);
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.insights-text {
+  color: var(--gray-700);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.cognitive-spreadsheet-section {
+  max-width: 1400px;
+  width: 100%;
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+
+.spreadsheet-subtitle {
+  font-size: 1.5rem;
+  font-weight: var(--font-semibold);
+  color: var(--gray-900);
+  margin-bottom: 1.5rem;
+  text-align: center;
+  padding: 0 2rem;
+}
+
+.cognitive-pdf-container {
+  background: white;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  width: 100%;
+  padding: 2rem;
+}
+
+.cognitive-pdf-container embed {
+  border: none;
+  width: 100%;
+  display: block;
+}
+
+.cognitive-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 3rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cognitive-description h3,
+.cognitive-tasks h3,
+.cognitive-results h3 {
+  font-size: var(--text-xl);
+  font-weight: var(--font-semibold);
+  color: var(--gray-900);
+  margin-bottom: 1rem;
+}
+
+.cognitive-description p {
+  color: var(--gray-700);
+  line-height: var(--leading-relaxed);
+  margin-bottom: 1.5rem;
+}
+
+.task-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.task-card {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  border-top: 3px solid var(--secondary);
+  transition: all 0.3s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.task-number {
+  width: 32px;
+  height: 32px;
+  background: var(--secondary);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--font-bold);
+  font-size: var(--text-sm);
+  margin-bottom: 0.75rem;
+}
+
+.task-card h4 {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--gray-900);
+  margin-bottom: 0.5rem;
+}
+
+.task-card p {
+  font-size: var(--text-sm);
+  color: var(--gray-600);
+  line-height: var(--leading-relaxed);
+  margin-bottom: 1rem;
+}
+
+.task-status {
+  font-size: var(--text-xs);
+  padding: 0.375rem 0.75rem;
+  border-radius: 20px;
+  font-weight: var(--font-medium);
+  text-align: center;
+  display: inline-block;
+}
+
+.task-status.pending {
+  background: var(--gray-100);
+  color: var(--gray-600);
+}
+
+.task-status.success {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--success);
+}
+
+.task-status.issues {
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--accent);
+}
+
+.cognitive-results {
+  margin-top: 3rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Improvements Section */
+.improvements-section {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+  color: var(--white);
+}
+
+.improvements-section .section-title,
+.improvements-section .section-subtitle {
+  color: var(--white);
+}
+
+.improvements-section .improvements-placeholder {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 800px;
+  margin: 3rem auto 0;
+}
+
+.improvements-section .placeholder-icon {
+  opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .firstclick-task-item {
+    grid-template-columns: 300px 250px 1fr;
+    gap: 1.5rem;
+  }
+
+  .firstclick-heatmaps img {
+    max-width: 900px;
+  }
+}
+
+@media (max-width: 992px) {
+  .heuristic-evaluation-item,
+  .heuristic-evaluation-item.reverse {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .heuristic-evaluation-item.reverse .heuristic-screen,
+  .heuristic-evaluation-item.reverse .heuristic-violations {
+    order: unset;
+  }
+
+  .heuristic-screen {
+    max-width: 350px;
+    margin: 0 auto;
+  }
+
+  .firstclick-task-item {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-bottom: 4rem;
+    align-items: start;
+  }
+
+  .firstclick-task-info {
+    padding: 1.25rem;
+  }
+
+  .firstclick-screen,
+  .firstclick-heatmaps {
+    max-width: 350px;
+    margin: 0 auto;
+    width: 100%;
+    height: auto;
+  }
+
+  .firstclick-heatmaps {
+    grid-template-rows: auto auto;
+  }
+
+  .evaluation-content,
+  .cognitive-content {
+    grid-template-columns: 1fr;
+  }
+
+  .task-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .heuristic-images-grid {
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .heuristic-images-grid img {
+    width: 95%;
+  }
+
+  .heuristic-analysis {
+    margin: 3rem auto 2rem;
+    padding: 0 1rem;
+  }
+
+  .analysis-title {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .analysis-text {
+    padding: 1.5rem;
+  }
+
+  .analysis-text p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .heuristic-charts {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .heuristic-evaluation-item {
+    margin-bottom: 3rem;
+  }
+
+  .heuristic-screen {
+    max-width: 280px;
+  }
+
+  .heuristic-violations {
+    grid-template-columns: 1fr;
+  }
+
+  .violation-card {
+    padding: 1.25rem;
+  }
+
+  .firstclick-task-item {
+    margin-bottom: 3rem;
+  }
+
+  .firstclick-screen {
+    max-width: 280px;
+  }
+
+  .firstclick-heatmaps {
+    max-width: 100%;
+  }
+
+  .firstclick-heatmaps img {
+    max-width: 100%;
+  }
+
+  .firstclick-task-info h3 {
+    font-size: var(--text-lg);
+  }
+
+  .firstclick-task-info p {
+    font-size: var(--text-sm);
+  }
+
+  .firstclick-success-rate {
+    font-size: var(--text-base);
+    padding: 0.625rem 1rem;
+  }
+
+  .task-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .task-card {
+    padding: 1.25rem;
+  }
+
+  .cognitive-questions li {
+    font-size: var(--text-sm);
+    padding: 0.875rem 1rem;
+    padding-left: 2.5rem;
+  }
+
+  .cognitive-questions li::before {
+    left: 1rem;
+    font-size: var(--text-base);
+  }
+
+  .cognitive-insights-section {
+    padding: 2rem 1.5rem;
+    margin: 2rem auto 0;
+  }
+
+  .insights-subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .insights-text {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .results-placeholder,
+  .findings-placeholder,
+  .improvements-placeholder {
+    padding: 2rem 1.5rem;
+  }
+
+  .placeholder-icon {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .evaluation-page {
+    padding-top: 60px;
+  }
+
+  .heuristic-images-grid {
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+
+  .heuristic-images-grid img {
+    width: 98%;
+  }
+
+  .heuristic-analysis {
+    margin: 2rem auto 1.5rem;
+  }
+
+  .analysis-title {
+    font-size: 1.3rem;
+  }
+
+  .analysis-text {
+    padding: 1.25rem;
+  }
+
+  .analysis-text p {
+    font-size: 0.9rem;
+  }
+
+  .heuristic-charts {
+    gap: 1rem;
+  }
+
+  .heuristic-screen {
+    max-width: 240px;
+    padding: 0.75rem;
+  }
+
+  .violation-card {
+    padding: 1rem;
+  }
+
+  .firstclick-screen {
+    max-width: 240px;
+    padding: 0.75rem;
+  }
+
+  .firstclick-heatmaps {
+    max-width: 100%;
+  }
+
+  .firstclick-heatmaps img {
+    max-width: 100%;
+    padding: 0.5rem;
+  }
+
+  .task-list li {
+    font-size: var(--text-sm);
+    padding: 0.625rem 0.875rem;
+    padding-left: 2rem;
+  }
+
+  .task-list li::before {
+    left: 0.75rem;
+  }
+
+  .cognitive-insights-section {
+    padding: 1.5rem 1.25rem;
+    margin: 1.5rem auto 0;
+  }
+
+  .insights-subtitle {
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+  }
+
+  .insights-text {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+}
