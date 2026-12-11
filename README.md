@@ -1,12 +1,33 @@
-# React + Vite
+# HobbyLocal · Human-Computer Interaction project (UFF)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Course project for **Human-Computer Interaction (IHC)** at Universidade Federal Fluminense (UFF), 2025.2.
 
-Currently, two official plugins are available:
+HobbyLocal is a concept app for discovering hobbies and local activities near you. This website documents the full design process, from user research to the evaluation of an interactive prototype.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Live:** [felipevilelafreire.github.io/UFF-IHCProject](https://felipevilelafreire.github.io/UFF-IHCProject/)
 
-## Expanding the ESLint configuration
+## What the site covers
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Page | Content |
+|---|---|
+| Immersion | The problem and the competitive analysis |
+| Research | Interviews, questionnaire results and personas |
+| Solution | The proposed solution and its main features |
+| Prototype | An interactive mobile prototype: map, search with filters, activity details, booking, agenda, community, favorites and profile |
+| Evaluation | First-click tests and a cognitive walkthrough, with results |
+| Team | The people behind the project |
+
+## Tech stack
+
+React · Vite · React Router · Leaflet (maps) · Recharts (charts) · GitHub Pages
+
+## Running locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Team
+
+Felipe, Guilherme, João and Ruan.
